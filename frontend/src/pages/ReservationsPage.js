@@ -31,7 +31,7 @@ export default function ReservationsPage() {
     try {
       await api.post('/reservations/table', formData);
       setConfirmed(true);
-      toast.success('Table reserve maadidvi 👍');
+      toast.success('Table reservation confirmed!');
       
       // Reset form after 3 seconds
       setTimeout(() => {
@@ -48,7 +48,7 @@ export default function ReservationsPage() {
         setConfirmed(false);
       }, 3000);
     } catch (error) {
-      toast.error('Swalpa problem aagide. Try again maadi');
+      toast.error('Failed to create reservation. Please try again.');
     } finally {
       setSubmitting(false);
     }
