@@ -90,9 +90,9 @@ export default function ReservationsPage() {
             data-testid="confirmation-message"
           >
             <div className="text-6xl mb-6">🎉</div>
-            <h2 className="text-4xl font-bold text-[#D4AF37] mb-4">Booking confirm aagide!</h2>
-            <p className="text-xl text-[#E0E0E0] mb-2">Super aagide 👍</p>
-            <p className="text-[#A89F91] mb-6">We'll see you at Jāga. Full enjoy maadi!</p>
+            <h2 className="text-4xl font-bold text-[#D4AF37] mb-4">Booking Confirmed!</h2>
+            <p className="text-xl text-[#E0E0E0] mb-2">Your table is reserved</p>
+            <p className="text-[#A89F91] mb-6">We'll see you at Jāga. Enjoy your evening!</p>
             <div className="text-sm text-[#A89F91]">
               Confirmation sent to {formData.email}
             </div>
