@@ -235,7 +235,7 @@ export default function StayBookingPage() {
                     <SelectContent className="bg-[#1A120B] border-[#D4AF37]/30 text-[#E0E0E0] z-[9999]">
                       {[1, 2, 3, 4].map((num) => (
                         <SelectItem key={num} value={String(num)}>
-                          {num} {num === 1 ? 'jana' : 'jana'}
+                          {num} {num === 1 ? 'Guest' : 'Guests'}
                         </SelectItem>
                       ))}
                     </SelectContent>
