@@ -104,7 +104,7 @@ export default function AdminDashboard() {
       <header className="bg-[#1A120B] border-b border-white/5 px-6 py-4">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div>
-            <h1 className="text-3xl font-bold text-gradient-gold">JAGA Admin</h1>
+            <h1 className="text-3xl font-bold text-gradient-gold">Jāga Admin</h1>
             <p className="text-[#A89F91] text-sm">{adminEmail}</p>
           </div>
           <button
