@@ -107,7 +107,7 @@ export default function ReservationsPage() {
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <Label htmlFor="name" className="text-[#A89F91] mb-2 block">Hesaru (Name)</Label>
+                  <Label htmlFor="name" className="text-[#A89F91] mb-2 block">Name</Label>
                   <Input
                     id="name"
                     data-testid="reservation-name-input"
