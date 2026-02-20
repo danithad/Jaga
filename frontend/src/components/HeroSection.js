@@ -1,64 +1,7 @@
-import React, { useRef, useState } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
-import { Box, Text3D, PerspectiveCamera } from '@react-three/drei';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import * as THREE from 'three';
-
-function TVStatic() {
-  const meshRef = useRef();
-  
-  useFrame((state) => {
-    if (meshRef.current) {
-      // Animate static noise
-      meshRef.current.material.emissiveIntensity = 0.5 + Math.random() * 0.2;
-    }
-  });
-
-  return (
-    <mesh ref={meshRef} position={[0, 0, -0.1]}>
-      <planeGeometry args={[3.2, 2.4]} />
-      <meshStandardMaterial
-        color="#ffffff"
-        emissive="#888888"
-        emissiveIntensity={0.6}
-        roughness={0.8}
-      />
-    </mesh>
-  );
-}
-
-function VintageTV() {
-  const tvRef = useRef();
-  
-  useFrame((state) => {
-    if (tvRef.current) {
-      tvRef.current.rotation.y = Math.sin(state.clock.elapsedTime * 0.2) * 0.05;
-    }
-  });
-
-  return (
-    <group ref={tvRef} position={[0, 0, 0]}>
-      {/* TV Frame */}
-      <mesh position={[0, 0, 0]}>
-        <boxGeometry args={[4, 3, 0.5]} />
-        <meshStandardMaterial color="#2A1F1D" roughness={0.8} metalness={0.2} />
-      </mesh>
-      
-      {/* TV Screen */}
-      <TVStatic />
-      
-      {/* TV Stand */}
-      <mesh position={[0, -2, 0]}>
-        <cylinderGeometry args={[0.3, 0.4, 1, 8]} />
-        <meshStandardMaterial color="#2A1F1D" roughness={0.8} />
-      </mesh>
-    </group>
-  );
-}
 
 export default function HeroSection() {
-  const [showCTAs, setShowCTAs] = useState(true);
-
   const handleScroll = (sectionId) => {
     const element = document.getElementById(sectionId);
     if (element) {
@@ -68,31 +11,22 @@ export default function HeroSection() {
 
   return (
     <section className="relative h-screen w-full overflow-hidden bg-[#0F0F10]">
-      {/* 3D Canvas */}
+      {/* Animated Background */}
       <div className="absolute inset-0">
-        <Canvas shadows>
-          <PerspectiveCamera makeDefault position={[0, 0, 8]} />
-          
-          {/* Lighting */}
-          <ambientLight intensity={0.3} />
-          <spotLight
-            position={[5, 5, 5]}
-            angle={0.3}
-            penumbra={1}
-            intensity={1}
-            castShadow
-            color="#D4AF37"
+        {/* Vintage TV Static Effect */}
+        <div className="absolute inset-0 opacity-20">
+          <div
+            className="w-full h-full bg-cover bg-center animate-pulse"
+            style={{
+              backgroundImage: `url('https://images.unsplash.com/photo-1641192611638-e8b2cb090978?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwdHYlMjBzdGF0aWMlMjBub2lzZSUyMHRleHR1cmUlMjBibGFjayUyMGFuZCUyMHdoaXRlfGVufDB8fHx8MTc3MTU3MzE5MHww&ixlib=rb-4.1.0&q=85')`,
+              mixBlendMode: 'overlay',
+            }}
           />
-          <pointLight position={[-5, -5, -5]} intensity={0.5} color="#8B2635" />
-          
-          <VintageTV />
-          
-          {/* Floor */}
-          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -3, 0]} receiveShadow>
-            <planeGeometry args={[20, 20]} />
-            <meshStandardMaterial color="#1A120B" roughness={0.9} />
-          </mesh>
-        </Canvas>
+        </div>
+        
+        {/* Radial Gradient Lights */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[radial-gradient(circle,_rgba(212,175,55,0.15)_0%,_transparent_70%)] animate-pulse" />
+        <div className="absolute top-1/4 right-1/4 w-[400px] h-[400px] bg-[radial-gradient(circle,_rgba(139,38,53,0.1)_0%,_transparent_70%)]" />
       </div>
 
       {/* Overlay Content */}
