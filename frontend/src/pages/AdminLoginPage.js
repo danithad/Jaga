@@ -38,7 +38,7 @@ export default function AdminLoginPage() {
         className="w-full max-w-md"
       >
         <div className="text-center mb-12">
-          <h1 className="text-6xl font-bold text-gradient-gold mb-4">JAGA</h1>
+          <h1 className="text-6xl font-bold text-gradient-gold mb-4">Jāga</h1>
           <p className="text-[#A89F91] uppercase tracking-widest text-sm font-mono">Admin Portal</p>
         </div>
 
