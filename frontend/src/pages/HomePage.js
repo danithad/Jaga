@@ -1,10 +1,8 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import React, { useEffect, useRef } from 'react';
 import HeroSection from '@/components/HeroSection';
 import MenuSection from '@/components/MenuSection';
 import RooftopSection from '@/components/RooftopSection';
 import PartyHallSection from '@/components/PartyHallSection';
-import CulturalSection from '@/components/CulturalSection';
 import InstagramSection from '@/components/InstagramSection';
 import Footer from '@/components/Footer';
 
@@ -56,7 +54,6 @@ export default function HomePage() {
       <MenuSection />
       <RooftopSection />
       <PartyHallSection />
-      <CulturalSection />
       <InstagramSection />
       <Footer />
     </div>
