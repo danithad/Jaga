@@ -166,8 +166,8 @@ export default function StayBookingPage() {
             data-testid="stay-confirmation-message"
           >
             <div className="text-6xl mb-6">✨</div>
-            <h2 className="text-4xl font-bold text-[#D4AF37] mb-4">Nimma room ready ide!</h2>
-            <p className="text-xl text-[#E0E0E0] mb-2">Relax aagi enjoy maadi</p>
+            <h2 className="text-4xl font-bold text-[#D4AF37] mb-4">Room Booked Successfully!</h2>
+            <p className="text-xl text-[#E0E0E0] mb-2">Your stay is confirmed</p>
             <p className="text-[#A89F91] mb-6">See you soon at Jāga 🏨</p>
             <div className="bg-[#D4AF37]/10 border border-[#D4AF37]/30 rounded-sm p-6 inline-block">
               <p className="text-[#A89F91] text-sm mb-2">Total Amount</p>
