@@ -157,10 +157,10 @@ export default function TableReservationForm() {
             <span>Location</span>
           </Label>
           <Select value={formData.location} onValueChange={(value) => setFormData({ ...formData, location: value })}>
-            <SelectTrigger data-testid="reservation-location-select" className="bg-transparent border-b border-white/20 focus:border-[#D4AF37] rounded-none px-0 py-4 text-lg outline-none transition-all text-[#E0E0E0]">
+            <SelectTrigger data-testid="reservation-location-select" data-lenis-prevent className="bg-transparent border-b border-white/20 focus:border-[#D4AF37] rounded-none px-0 py-4 text-lg outline-none transition-all text-[#E0E0E0]">
               <SelectValue />
             </SelectTrigger>
-            <SelectContent className="bg-[#1A120B] border-[#D4AF37]/30 text-[#E0E0E0]">
+            <SelectContent className="bg-[#1A120B] border-[#D4AF37]/30 text-[#E0E0E0] z-[9999]">
               <SelectItem value="Indoor">Indoor</SelectItem>
               <SelectItem value="Rooftop">Rooftop</SelectItem>
             </SelectContent>
