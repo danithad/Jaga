@@ -329,7 +329,7 @@ export default function StayBookingPage() {
           className="mt-12 text-center text-[#A89F91]"
         >
           <p className="text-sm mb-2">📍 Nagarbhavi, Bengaluru, Karnataka 560072</p>
-          <p className="text-xs">Illi time slow aagutte • Stories start here</p>
+          <p className="text-xs">Experience comfort and luxury at Jāga</p>
         </motion.div>
       </div>
     </div>
