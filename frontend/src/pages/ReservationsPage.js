@@ -209,8 +209,8 @@ export default function ReservationsPage() {
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent className="bg-[#1A120B] border-[#D4AF37]/30 text-[#E0E0E0] z-[9999]">
-                    <SelectItem value="Indoor">Indoor (Ulle)</SelectItem>
-                    <SelectItem value="Rooftop">Rooftop (Mele)</SelectItem>
+                    <SelectItem value="Indoor">Indoor</SelectItem>
+                    <SelectItem value="Rooftop">Rooftop</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
