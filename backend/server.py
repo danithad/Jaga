@@ -317,7 +317,7 @@ async def create_stay_booking(booking: StayBookingCreate):
     new_booking = StayBooking(**booking.model_dump())
     await db.stay_bookings.insert_one(new_booking.model_dump())
     
-    message = f"Namaskara {booking.name}! Nimma room ready ide ✨ at Jāga, Nagarbhavi from {booking.check_in} to {booking.check_out}. Relax aagi enjoy maadi!"
+    message = f"Hi {booking.name}, your stay booking at Jāga, Nagarbhavi from {booking.check_in} to {booking.check_out} is confirmed!"
     await send_booking_notification(booking.phone, message)
     
     return new_booking
