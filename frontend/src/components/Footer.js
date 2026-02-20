@@ -1,5 +1,4 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { Instagram, Mail, Phone, MapPin } from 'lucide-react';
 
 export default function Footer() {
@@ -13,10 +12,7 @@ export default function Footer() {
             <p className="text-[#A89F91] text-sm leading-relaxed">
               Drink. Dine. Stay.
               <br />
-              Idu namma Bengaluru
-            </p>
-            <p className="text-[#A89F91] text-xs mt-4 italic">
-              Slow evenings, strong drinks
+              Where Old Bangalore meets modern luxury.
             </p>
           </div>
 
@@ -26,7 +22,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {[
                 { label: 'Menu', href: '/#menu-section' },
-                { label: 'Rooftop (Mele)', href: '/#rooftop-section' },
+                { label: 'Rooftop', href: '/#rooftop-section' },
                 { label: 'Party Hall', href: '/#party-hall-section' },
                 { label: 'Reservations', href: '/reservations' },
                 { label: 'Stay', href: '/stay' },
@@ -69,7 +65,7 @@ export default function Footer() {
             <ul className="space-y-2 text-[#A89F91] text-sm">
               <li>Monday - Thursday: 5 PM - 12 AM</li>
               <li>Friday - Sunday: 12 PM - 1 AM</li>
-              <li className="text-[#D4AF37] font-semibold mt-4">Banni, friends jothe enjoy maadi</li>
+              <li className="text-[#D4AF37] font-semibold mt-4">Reservations Recommended</li>
             </ul>
           </div>
         </div>
@@ -98,13 +94,6 @@ export default function Footer() {
               Admin
             </a>
           </div>
-        </div>
-
-        {/* Cultural Message */}
-        <div className="mt-8 text-center">
-          <p className="text-[#A89F91] text-xs italic">
-            Illi time slow aagutte • Stories start here
-          </p>
         </div>
       </div>
     </footer>
