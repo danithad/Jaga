@@ -83,7 +83,7 @@ export default function MenuSection() {
             Drink & Dine
           </h2>
           <p className="text-lg md:text-xl text-[#A89F91] max-w-2xl mx-auto leading-relaxed">
-            Oota ready ide. Try maadi — house special ide. Friends jothe enjoy maadi.
+            Experience Old Bangalore flavors with a modern twist. Our carefully curated menu brings together the warmth of tradition and contemporary taste.
           </p>
         </motion.div>
 
