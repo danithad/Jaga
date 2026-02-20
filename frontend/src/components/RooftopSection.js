@@ -57,7 +57,7 @@ export default function RooftopSection() {
             Rooftop Experience
           </h2>
           <p className="text-lg md:text-xl text-[#A89F91] mb-8 leading-relaxed">
-            Mele hogona? Bangalore view nodi. Idu namma skyline.
+            Elevate your evening under the Bangalore stars. Our rooftop offers a perfect blend of ambiance, music, and skyline views.
           </p>
           
           <div className="grid grid-cols-3 gap-8 mb-12">
