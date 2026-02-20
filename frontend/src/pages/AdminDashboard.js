@@ -320,56 +320,59 @@ export default function AdminDashboard() {
                     </tr>
                   </thead>
                   <tbody>
-                    {stayBookings.map((booking, index) => (
-                      <tr key={booking.id} className="border-b border-white/5 hover:bg-[#2A1F1D]/30" data-testid={`stay-booking-row-${index}`}>
-                        <td className="px-6 py-4 text-[#E0E0E0]">{booking.name}</td>
-                        <td className="px-6 py-4 text-[#A89F91] text-sm">
-                          {booking.email}<br />
-                          {booking.phone}
-                        </td>
-                        <td className="px-6 py-4 text-[#E0E0E0]">{booking.room_type}</td>
-                        <td className="px-6 py-4 text-[#E0E0E0]">
-                          <div className="text-sm">
-                            <div>{booking.check_in}</div>
-                            <div className="text-[#A89F91]">{booking.check_out}</div>
-                          </div>
-                        </td>
-                        <td className="px-6 py-4 text-[#E0E0E0]">{booking.guests}</td>
-                        <td className="px-6 py-4 text-[#D4AF37] font-semibold">₹{booking.total_price}</td>
-                        <td className="px-6 py-4">
-                          <span className={`uppercase text-xs font-mono ${getStatusColor(booking.status)}`}>
-                            {booking.status}
-                          </span>
-                        </td>
-                        <td className="px-6 py-4">
-                          <div className="flex gap-2">
-                            {booking.status !== 'confirmed' && (
-                              <button
-                                onClick={() => updateStayStatus(booking.id, 'confirmed')}
-                                className="p-2 bg-green-600/20 hover:bg-green-600/30 text-green-500 rounded transition-colors"
-                                title="Confirm"
-                              >
-                                <Check className="w-4 h-4" />
-                              </button>
-                            )}
-                            {booking.status !== 'cancelled' && (
-                              <button
-                                onClick={() => updateStayStatus(booking.id, 'cancelled')}
-                                className="p-2 bg-red-600/20 hover:bg-red-600/30 text-red-500 rounded transition-colors"
-                                title="Cancel"
-                              >
-                                <X className="w-4 h-4" />
-                              </button>
-                            )}
-                          </div>
-                        </td>
+                    {stayBookings.length > 0 ? (
+                      stayBookings.map((booking, index) => (
+                        <tr key={booking.id} className="border-b border-white/5 hover:bg-[#2A1F1D]/30" data-testid={`stay-booking-row-${index}`}>
+                          <td className="px-6 py-4 text-[#E0E0E0]">{booking.name}</td>
+                          <td className="px-6 py-4 text-[#A89F91] text-sm">
+                            {booking.email}<br />
+                            {booking.phone}
+                          </td>
+                          <td className="px-6 py-4 text-[#E0E0E0]">{booking.room_type}</td>
+                          <td className="px-6 py-4 text-[#E0E0E0]">
+                            <div className="text-sm">
+                              <div>{booking.check_in}</div>
+                              <div className="text-[#A89F91]">{booking.check_out}</div>
+                            </div>
+                          </td>
+                          <td className="px-6 py-4 text-[#E0E0E0]">{booking.guests}</td>
+                          <td className="px-6 py-4 text-[#D4AF37] font-semibold">₹{booking.total_price}</td>
+                          <td className="px-6 py-4">
+                            <span className={`uppercase text-xs font-mono ${getStatusColor(booking.status)}`}>
+                              {booking.status}
+                            </span>
+                          </td>
+                          <td className="px-6 py-4">
+                            <div className="flex gap-2">
+                              {booking.status !== 'confirmed' && (
+                                <button
+                                  onClick={() => updateStayStatus(booking.id, 'confirmed')}
+                                  className="p-2 bg-green-600/20 hover:bg-green-600/30 text-green-500 rounded transition-colors"
+                                  title="Confirm"
+                                >
+                                  <Check className="w-4 h-4" />
+                                </button>
+                              )}
+                              {booking.status !== 'cancelled' && (
+                                <button
+                                  onClick={() => updateStayStatus(booking.id, 'cancelled')}
+                                  className="p-2 bg-red-600/20 hover:bg-red-600/30 text-red-500 rounded transition-colors"
+                                  title="Cancel"
+                                >
+                                  <X className="w-4 h-4" />
+                                </button>
+                              )}
+                            </div>
+                          </td>
+                        </tr>
+                      ))
+                    ) : (
+                      <tr>
+                        <td colSpan="8" className="text-center py-12 text-[#A89F91]">No bookings yet</td>
                       </tr>
-                    ))}
+                    )}
                   </tbody>
                 </table>
-                {stayBookings.length === 0 && (
-                  <div className="text-center py-12 text-[#A89F91]">No bookings yet</div>
-                )}
               </div>
             </div>
           </TabsContent>
