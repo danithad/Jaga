@@ -186,7 +186,7 @@ export default function StayBookingPage() {
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <Label className="text-[#A89F91] mb-2 block">Hesaru (Name)</Label>
+                  <Label className="text-[#A89F91] mb-2 block">Name</Label>
                   <Input
                     data-testid="stay-name-input"
                     value={formData.name}
