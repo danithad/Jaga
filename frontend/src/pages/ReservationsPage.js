@@ -248,7 +248,7 @@ export default function ReservationsPage() {
           className="mt-12 text-center text-[#A89F91]"
         >
           <p className="text-sm mb-2">📍 Nagarbhavi, Bengaluru, Karnataka 560072</p>
-          <p className="text-xs">Friends jothe enjoy maadi • Full chill maadi</p>
+          <p className="text-xs">Experience the perfect evening at Jāga</p>
         </motion.div>
       </div>
     </div>
