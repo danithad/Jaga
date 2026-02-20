@@ -223,7 +223,7 @@ export default function ReservationsPage() {
                   value={formData.special_requests}
                   onChange={(e) => setFormData({ ...formData, special_requests: e.target.value })}
                   className="bg-transparent border border-white/20 focus:border-[#D4AF37] rounded-sm px-4 py-4 text-base outline-none transition-all placeholder:text-white/20 text-[#E0E0E0] min-h-[100px]"
-                  placeholder="Anything special? Heli (Tell us)"
+                  placeholder="Any dietary restrictions or special occasions?"
                 />
               </div>
 
