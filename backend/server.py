@@ -291,7 +291,7 @@ async def create_party_hall_booking(booking: PartyHallBookingCreate):
     new_booking = PartyHallBooking(**booking.model_dump())
     await db.party_hall_bookings.insert_one(new_booking.model_dump())
     
-    message = f"Namaskara {booking.name}! Party hall booking received for {booking.date} at Jāga, Nagarbhavi. Full chill maadi! We'll confirm soon 🎉"
+    message = f"Hi {booking.name}, your party hall booking at Jāga, Nagarbhavi for {booking.date} is received. We'll confirm shortly!"
     await send_booking_notification(booking.phone, message)
     
     return new_booking
