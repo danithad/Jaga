@@ -141,7 +141,7 @@ export default function MenuSection() {
             onClick={() => setShowReservation(!showReservation)}
             className="bg-[#D4AF37] text-black hover:bg-[#F5E6D3] rounded-none uppercase font-mono tracking-widest text-sm px-12 py-5 transition-all duration-300 glow-gold-hover inline-block"
           >
-            {showReservation ? 'Hide Reservation Form' : 'Reserve Your Table'}
+            {showReservation ? 'Hide Form' : 'Table Reserve Maadi'}
           </button>
         </motion.div>
 
