@@ -38,7 +38,7 @@ export default function HeroSection() {
           transition={{ duration: 1, delay: 0.5 }}
           className="text-center mb-12"
         >
-          <h1 className="text-7xl md:text-9xl font-bold text-gradient-gold mb-4">
+          <h1 className="text-7xl md:text-9xl font-bold text-gradient-gold mb-4" style={{ lineHeight: '1.2' }}>
             Jāga
           </h1>
           <p className="text-lg md:text-2xl font-mono tracking-widest uppercase text-[#A89F91]">
