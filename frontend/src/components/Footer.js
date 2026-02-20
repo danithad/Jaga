@@ -34,7 +34,7 @@ export default function Footer() {
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className=\"text-[#A89F91] hover:text-[#D4AF37] transition-colors text-sm\"
+                    className="text-[#A89F91] hover:text-[#D4AF37] transition-colors text-sm"
                     data-testid={`footer-link-${link.label.toLowerCase().replace(/ /g, '-')}`}
                   >
                     {link.label}
