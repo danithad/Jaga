@@ -1,44 +1,5 @@
-import React, { useRef } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
-import { Stars, PerspectiveCamera } from '@react-three/drei';
+import React from 'react';
 import { motion } from 'framer-motion';
-import * as THREE from 'three';
-
-function AnimatedStars() {
-  const starsRef = useRef();
-  
-  useFrame((state) => {
-    if (starsRef.current) {
-      starsRef.current.rotation.y = state.clock.elapsedTime * 0.05;
-    }
-  });
-
-  return <Stars ref={starsRef} radius={100} depth={50} count={5000} factor={4} saturation={0} fade speed={1} />;
-}
-
-function Skyline() {
-  const groupRef = useRef();
-  
-  const buildings = [
-    { x: -8, y: 2, height: 4, width: 1.5 },
-    { x: -5, y: 1.5, height: 3, width: 1.2 },
-    { x: -2, y: 3, height: 6, width: 1.8 },
-    { x: 1, y: 1, height: 2, width: 1 },
-    { x: 4, y: 2.5, height: 5, width: 1.5 },
-    { x: 7, y: 1.5, height: 3, width: 1.3 },
-  ];
-
-  return (
-    <group ref={groupRef} position={[0, -5, -15]}>
-      {buildings.map((building, index) => (
-        <mesh key={index} position={[building.x, building.y, 0]}>
-          <boxGeometry args={[building.width, building.height, 1]} />
-          <meshBasicMaterial color="#1A120B" />
-        </mesh>
-      ))}
-    </group>
-  );
-}
 
 export default function RooftopSection() {
   const handleReservation = () => {
@@ -50,19 +11,37 @@ export default function RooftopSection() {
 
   return (
     <section id="rooftop-section" className="relative h-screen w-full overflow-hidden bg-gradient-to-b from-[#0F0F10] to-[#1A120B]">
-      {/* 3D Canvas - Skyline */}
+      {/* Background Image with Overlay */}
       <div className="absolute inset-0">
-        <Canvas>
-          <PerspectiveCamera makeDefault position={[0, 0, 10]} />
-          <ambientLight intensity={0.2} />
-          <AnimatedStars />
-          <Skyline />
-          
-          {/* String lights effect */}
-          <pointLight position={[-4, 2, 5]} intensity={0.5} color="#D4AF37" />
-          <pointLight position={[0, 3, 5]} intensity={0.5} color="#D4AF37" />
-          <pointLight position={[4, 2, 5]} intensity={0.5} color="#D4AF37" />
-        </Canvas>
+        <img
+          src="https://images.unsplash.com/photo-1563138216-8ff2e182ccbd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxyb29mdG9wJTIwYmFyJTIwbmlnaHQlMjBjaXR5JTIwc2t5bGluZSUyMHNpbGhvdWV0dGUlMjBsaWdodHN8ZW58MHx8fHwxNzcxNTczMTk3fDA&ixlib=rb-4.1.0&q=85"
+          alt="Rooftop"
+          className="w-full h-full object-cover opacity-40"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#1A120B] via-[#1A120B]/50 to-transparent" />
+        
+        {/* Animated stars effect */}
+        <div className="absolute inset-0 opacity-30">
+          {[...Array(50)].map((_, i) => (
+            <motion.div
+              key={i}
+              className="absolute w-1 h-1 bg-[#D4AF37] rounded-full"
+              style={{
+                top: `${Math.random() * 60}%`,
+                left: `${Math.random() * 100}%`,
+              }}
+              animate={{
+                opacity: [0.2, 1, 0.2],
+                scale: [0.8, 1.2, 0.8],
+              }}
+              transition={{
+                duration: 2 + Math.random() * 2,
+                repeat: Infinity,
+                delay: Math.random() * 2,
+              }}
+            />
+          ))}
+        </div>
       </div>
 
       {/* Content Overlay */}
