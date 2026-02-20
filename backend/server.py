@@ -264,8 +264,8 @@ async def create_table_reservation(reservation: TableReservationCreate):
     new_reservation = TableReservation(**reservation.model_dump())
     await db.table_reservations.insert_one(new_reservation.model_dump())
     
-    # Send notification
-    message = f"Hi {reservation.name}, your table reservation at JAGA for {reservation.date} at {reservation.time} is confirmed!"
+    # Send notification with Kanglish
+    message = f"Namaskara {reservation.name}! Table reserve maadidvi 👍 at Jāga, Nagarbhavi for {reservation.date} at {reservation.time}. See you soon!"
     await send_booking_notification(reservation.phone, message)
     
     return new_reservation
