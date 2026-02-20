@@ -97,7 +97,7 @@ export default function StayBookingPage() {
             Stay With Us
           </h1>
           <p className="text-lg md:text-xl text-[#A89F91] leading-relaxed">
-            Illi stay maadi, relax aagi. Comfort full ide.
+            Experience boutique comfort at Jāga. Where Old Bangalore charm meets modern luxury.
           </p>
         </motion.div>
 
