@@ -39,10 +39,13 @@ export default function HeroSection() {
           className="text-center mb-12"
         >
           <h1 className="text-7xl md:text-9xl font-bold text-gradient-gold mb-4">
-            JAGA
+            Jāga
           </h1>
           <p className="text-lg md:text-2xl font-mono tracking-widest uppercase text-[#A89F91]">
             Drink. Dine. Stay.
+          </p>
+          <p className="text-base md:text-lg text-[#A89F91] mt-4">
+            Namaskara, Banni inside banni
           </p>
         </motion.div>
 
@@ -55,7 +58,7 @@ export default function HeroSection() {
         >
           <button
             data-testid="hero-reserve-table-btn"
-            onClick={() => handleScroll('menu-section')}
+            onClick={() => window.location.href = '/reservations'}
             className="bg-[#D4AF37] text-black hover:bg-[#F5E6D3] rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300 glow-gold-hover"
           >
             Reserve Table
@@ -72,11 +75,11 @@ export default function HeroSection() {
             onClick={() => handleScroll('rooftop-section')}
             className="border border-[#D4AF37]/30 text-[#D4AF37] hover:bg-[#D4AF37]/10 rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
           >
-            Rooftop
+            Mele Hogona?
           </button>
           <button
             data-testid="hero-stay-btn"
-            onClick={() => handleScroll('stay-section')}
+            onClick={() => window.location.href = '/stay'}
             className="bg-[#8B2635] text-[#F5E6D3] hover:bg-[#4A0404] rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
           >
             Stay With Us
