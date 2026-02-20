@@ -4,7 +4,6 @@ import HeroSection from '@/components/HeroSection';
 import MenuSection from '@/components/MenuSection';
 import RooftopSection from '@/components/RooftopSection';
 import PartyHallSection from '@/components/PartyHallSection';
-import StaySection from '@/components/StaySection';
 import InstagramSection from '@/components/InstagramSection';
 import Footer from '@/components/Footer';
 
@@ -56,7 +55,6 @@ export default function HomePage() {
       <MenuSection />
       <RooftopSection />
       <PartyHallSection />
-      <StaySection />
       <InstagramSection />
       <Footer />
     </div>
