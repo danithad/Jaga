@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div>
-            <h3 className="text-4xl font-bold text-gradient-gold mb-4">Jāga</h3>
+            <h3 className="text-4xl font-bold text-gradient-gold mb-4" style={{ lineHeight: '1.2' }}>Jāga</h3>
             <p className="text-[#A89F91] text-sm leading-relaxed">
               Drink. Dine. Stay.
               <br />
