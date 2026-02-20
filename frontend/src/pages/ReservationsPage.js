@@ -78,7 +78,7 @@ export default function ReservationsPage() {
             Table Reservation
           </h1>
           <p className="text-lg md:text-xl text-[#A89F91] leading-relaxed">
-            Namaskara, welcome to Jāga. Table reserve maadi, full chill maadi.
+            Reserve your table at Jāga. Experience the perfect evening.
           </p>
         </motion.div>
 
