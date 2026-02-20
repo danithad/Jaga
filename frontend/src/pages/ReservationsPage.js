@@ -234,7 +234,7 @@ export default function ReservationsPage() {
                 disabled={submitting}
                 className="w-full bg-[#D4AF37] text-black hover:bg-[#F5E6D3] rounded-none uppercase font-mono tracking-widest text-sm px-12 py-5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed glow-gold-hover"
               >
-                {submitting ? 'Swalpa wait maadi...' : 'Confirm Reservation'}
+                {submitting ? 'Please wait...' : 'Confirm Reservation'}
               </button>
             </form>
           </motion.div>
