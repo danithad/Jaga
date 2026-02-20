@@ -21,6 +21,18 @@ export default function HomePage() {
         duration: 1.2,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
         smoothWheel: true,
+        prevent: (node) => {
+          // Prevent Lenis from intercepting clicks on buttons, inputs, and interactive elements
+          return node.tagName === 'BUTTON' || 
+                 node.tagName === 'INPUT' || 
+                 node.tagName === 'SELECT' || 
+                 node.tagName === 'TEXTAREA' ||
+                 node.hasAttribute('data-lenis-prevent') ||
+                 node.closest('button') !== null ||
+                 node.closest('[role="button"]') !== null ||
+                 node.closest('input') !== null ||
+                 node.closest('select') !== null;
+        },
       });
 
       function raf(time) {
