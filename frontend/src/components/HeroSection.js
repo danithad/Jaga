@@ -44,9 +44,6 @@ export default function HeroSection() {
           <p className="text-lg md:text-2xl font-mono tracking-widest uppercase text-[#A89F91]">
             Drink. Dine. Stay.
           </p>
-          <p className="text-base md:text-lg text-[#A89F91] mt-4">
-            Namaskara, Banni inside banni
-          </p>
         </motion.div>
 
         {/* CTA Buttons */}
@@ -75,7 +72,7 @@ export default function HeroSection() {
             onClick={() => handleScroll('rooftop-section')}
             className="border border-[#D4AF37]/30 text-[#D4AF37] hover:bg-[#D4AF37]/10 rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
           >
-            Mele Hogona?
+            Rooftop
           </button>
           <button
             data-testid="hero-stay-btn"
