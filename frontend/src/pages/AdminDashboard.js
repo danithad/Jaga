@@ -172,53 +172,56 @@ export default function AdminDashboard() {
                     </tr>
                   </thead>
                   <tbody>
-                    {tableReservations.map((reservation, index) => (
-                      <tr key={reservation.id} className="border-b border-white/5 hover:bg-[#2A1F1D]/30" data-testid={`table-reservation-row-${index}`}>
-                        <td className="px-6 py-4 text-[#E0E0E0]">{reservation.name}</td>
-                        <td className="px-6 py-4 text-[#A89F91] text-sm">
-                          {reservation.email}<br />
-                          {reservation.phone}
-                        </td>
-                        <td className="px-6 py-4 text-[#E0E0E0]">
-                          {reservation.date}<br />
-                          <span className="text-[#A89F91] text-sm">{reservation.time}</span>
-                        </td>
-                        <td className="px-6 py-4 text-[#E0E0E0]">{reservation.guests}</td>
-                        <td className="px-6 py-4 text-[#E0E0E0]">{reservation.location}</td>
-                        <td className="px-6 py-4">
-                          <span className={`uppercase text-xs font-mono ${getStatusColor(reservation.status)}`}>
-                            {reservation.status}
-                          </span>
-                        </td>
-                        <td className="px-6 py-4">
-                          <div className="flex gap-2">
-                            {reservation.status !== 'confirmed' && (
-                              <button
-                                onClick={() => updateReservationStatus(reservation.id, 'confirmed')}
-                                className="p-2 bg-green-600/20 hover:bg-green-600/30 text-green-500 rounded transition-colors"
-                                title="Confirm"
-                              >
-                                <Check className="w-4 h-4" />
-                              </button>
-                            )}
-                            {reservation.status !== 'cancelled' && (
-                              <button
-                                onClick={() => updateReservationStatus(reservation.id, 'cancelled')}
-                                className="p-2 bg-red-600/20 hover:bg-red-600/30 text-red-500 rounded transition-colors"
-                                title="Cancel"
-                              >
-                                <X className="w-4 h-4" />
-                              </button>
-                            )}
-                          </div>
-                        </td>
+                    {tableReservations.length > 0 ? (
+                      tableReservations.map((reservation, index) => (
+                        <tr key={reservation.id} className="border-b border-white/5 hover:bg-[#2A1F1D]/30" data-testid={`table-reservation-row-${index}`}>
+                          <td className="px-6 py-4 text-[#E0E0E0]">{reservation.name}</td>
+                          <td className="px-6 py-4 text-[#A89F91] text-sm">
+                            {reservation.email}<br />
+                            {reservation.phone}
+                          </td>
+                          <td className="px-6 py-4 text-[#E0E0E0]">
+                            {reservation.date}<br />
+                            <span className="text-[#A89F91] text-sm">{reservation.time}</span>
+                          </td>
+                          <td className="px-6 py-4 text-[#E0E0E0]">{reservation.guests}</td>
+                          <td className="px-6 py-4 text-[#E0E0E0]">{reservation.location}</td>
+                          <td className="px-6 py-4">
+                            <span className={`uppercase text-xs font-mono ${getStatusColor(reservation.status)}`}>
+                              {reservation.status}
+                            </span>
+                          </td>
+                          <td className="px-6 py-4">
+                            <div className="flex gap-2">
+                              {reservation.status !== 'confirmed' && (
+                                <button
+                                  onClick={() => updateReservationStatus(reservation.id, 'confirmed')}
+                                  className="p-2 bg-green-600/20 hover:bg-green-600/30 text-green-500 rounded transition-colors"
+                                  title="Confirm"
+                                >
+                                  <Check className="w-4 h-4" />
+                                </button>
+                              )}
+                              {reservation.status !== 'cancelled' && (
+                                <button
+                                  onClick={() => updateReservationStatus(reservation.id, 'cancelled')}
+                                  className="p-2 bg-red-600/20 hover:bg-red-600/30 text-red-500 rounded transition-colors"
+                                  title="Cancel"
+                                >
+                                  <X className="w-4 h-4" />
+                                </button>
+                              )}
+                            </div>
+                          </td>
+                        </tr>
+                      ))
+                    ) : (
+                      <tr>
+                        <td colSpan="7" className="text-center py-12 text-[#A89F91]">No reservations yet</td>
                       </tr>
-                    ))}
+                    )}
                   </tbody>
                 </table>
-                {tableReservations.length === 0 && (
-                  <div className="text-center py-12 text-[#A89F91]">No reservations yet</div>
-                )}
               </div>
             </div>
           </TabsContent>
