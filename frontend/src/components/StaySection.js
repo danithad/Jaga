@@ -168,6 +168,7 @@ export default function StaySection() {
         >
           <button
             data-testid="stay-book-btn"
+            data-lenis-prevent
             onClick={() => setShowBooking(!showBooking)}
             className="bg-[#D4AF37] text-black hover:bg-[#F5E6D3] rounded-none uppercase font-mono tracking-widest text-sm px-12 py-5 transition-all duration-300 glow-gold-hover"
           >
