@@ -105,10 +105,10 @@ export default function TableReservationForm() {
               <span>Guests</span>
             </Label>
             <Select value={formData.guests} onValueChange={(value) => setFormData({ ...formData, guests: value })}>
-              <SelectTrigger data-testid="reservation-guests-select" className="bg-transparent border-b border-white/20 focus:border-[#D4AF37] rounded-none px-0 py-4 text-lg outline-none transition-all text-[#E0E0E0]">
+              <SelectTrigger data-testid="reservation-guests-select" data-lenis-prevent className="bg-transparent border-b border-white/20 focus:border-[#D4AF37] rounded-none px-0 py-4 text-lg outline-none transition-all text-[#E0E0E0]">
                 <SelectValue />
               </SelectTrigger>
-              <SelectContent className="bg-[#1A120B] border-[#D4AF37]/30 text-[#E0E0E0]">
+              <SelectContent className="bg-[#1A120B] border-[#D4AF37]/30 text-[#E0E0E0] z-[9999]">
                 {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((num) => (
                   <SelectItem key={num} value={String(num)}>
                     {num} {num === 1 ? 'Guest' : 'Guests'}
