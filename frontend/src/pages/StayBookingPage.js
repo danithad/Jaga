@@ -43,7 +43,7 @@ export default function StayBookingPage() {
 
     const total = calculateTotal();
     if (total <= 0) {
-      toast.error('Valid dates haaki');
+      toast.error('Please select valid check-in and check-out dates');
       setSubmitting(false);
       return;
     }
@@ -52,7 +52,7 @@ export default function StayBookingPage() {
       const bookingData = { ...formData, total_price: total };
       await api.post('/bookings/stay', bookingData);
       setConfirmed(true);
-      toast.success('Nimma room ready ide ✨');
+      toast.success('Room booking confirmed!');
       
       setTimeout(() => {
         setFormData({
@@ -67,7 +67,7 @@ export default function StayBookingPage() {
         setConfirmed(false);
       }, 4000);
     } catch (error) {
-      toast.error('Swalpa problem aagide. Again try maadi');
+      toast.error('Failed to create booking. Please try again.');
     } finally {
       setSubmitting(false);
     }
