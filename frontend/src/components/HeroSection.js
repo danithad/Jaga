@@ -47,43 +47,41 @@ export default function HeroSection() {
         </motion.div>
 
         {/* CTA Buttons */}
-        {showCTAs && (
-          <motion.div
-            initial={{ opacity: 0, y: 50 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 1 }}
-            className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl w-full"
+        <motion.div
+          initial={{ opacity: 0, y: 50 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 1 }}
+          className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl w-full"
+        >
+          <button
+            data-testid="hero-reserve-table-btn"
+            onClick={() => handleScroll('menu-section')}
+            className="bg-[#D4AF37] text-black hover:bg-[#F5E6D3] rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300 glow-gold-hover"
           >
-            <button
-              data-testid="hero-reserve-table-btn"
-              onClick={() => handleScroll('menu-section')}
-              className="bg-[#D4AF37] text-black hover:bg-[#F5E6D3] rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300 glow-gold-hover"
-            >
-              Reserve Table
-            </button>
-            <button
-              data-testid="hero-party-hall-btn"
-              onClick={() => handleScroll('party-hall-section')}
-              className="border border-[#D4AF37]/30 text-[#D4AF37] hover:bg-[#D4AF37]/10 rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
-            >
-              Party Hall
-            </button>
-            <button
-              data-testid="hero-rooftop-btn"
-              onClick={() => handleScroll('rooftop-section')}
-              className="border border-[#D4AF37]/30 text-[#D4AF37] hover:bg-[#D4AF37]/10 rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
-            >
-              Rooftop
-            </button>
-            <button
-              data-testid="hero-stay-btn"
-              onClick={() => handleScroll('stay-section')}
-              className="bg-[#8B2635] text-[#F5E6D3] hover:bg-[#4A0404] rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
-            >
-              Stay With Us
-            </button>
-          </motion.div>
-        )}
+            Reserve Table
+          </button>
+          <button
+            data-testid="hero-party-hall-btn"
+            onClick={() => handleScroll('party-hall-section')}
+            className="border border-[#D4AF37]/30 text-[#D4AF37] hover:bg-[#D4AF37]/10 rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
+          >
+            Party Hall
+          </button>
+          <button
+            data-testid="hero-rooftop-btn"
+            onClick={() => handleScroll('rooftop-section')}
+            className="border border-[#D4AF37]/30 text-[#D4AF37] hover:bg-[#D4AF37]/10 rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
+          >
+            Rooftop
+          </button>
+          <button
+            data-testid="hero-stay-btn"
+            onClick={() => handleScroll('stay-section')}
+            className="bg-[#8B2635] text-[#F5E6D3] hover:bg-[#4A0404] rounded-none uppercase font-mono tracking-widest text-xs px-6 py-4 transition-all duration-300"
+          >
+            Stay With Us
+          </button>
+        </motion.div>
 
         {/* Scroll Indicator */}
         <motion.div
